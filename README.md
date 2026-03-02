@@ -1,0 +1,2 @@
+# Studchat
+Assistant intelligent 
